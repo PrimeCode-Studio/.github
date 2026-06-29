@@ -65,7 +65,7 @@ Clean, modern, and user-focused digital experiences.
 
 <td align="center" width="33%">
 
-<img src="https://avatars.githubusercontent.com/u/1?v=4" width="120px" style="border-radius:50%">
+<img src="https://res.cloudinary.com/daqfdqebj/image/upload/v1782718280/Screenshot_2026-06-29_130106_qlhdri.png" width="120px" style="border-radius:50%">
 
 ### 👨‍💻 Aniket Barai
 
@@ -73,13 +73,13 @@ Clean, modern, and user-focused digital experiences.
 
 Building scalable web applications and leading product development.
 
-<a href="https://github.com/YOUR_USERNAME">🔗 GitHub</a>
+<a href="https://github.com/">🔗 GitHub</a>
 
 </td>
 
 <td align="center" width="33%">
 
-<img src="https://avatars.githubusercontent.com/u/1?v=4" width="120px" style="border-radius:50%">
+<img src="https://res.cloudinary.com/daqfdqebj/image/upload/v1782718510/Screenshot_2026-06-29_130445_ai7nuk.png" width="120px" style="border-radius:50%">
 
 ### 👨‍💻 Shreya Raut
 
@@ -87,7 +87,7 @@ Building scalable web applications and leading product development.
 
 Focused on modern frontend experiences and full-stack architecture.
 
-<a href="https://github.com/YOUR_USERNAME">🔗 GitHub</a>
+<a href="https://github.com/shreyaraut2008">🔗 GitHub</a>
 
 </td>
 
@@ -101,7 +101,7 @@ Focused on modern frontend experiences and full-stack architecture.
 
 Specializing in backend systems, automation, and AI integrations.
 
-<a href="https://github.com/YOUR_USERNAME">🔗 GitHub</a>
+<a href="https://github.com/Satyam-Gupta-Hub99">🔗 GitHub</a>
 
 </td>
 
