@@ -77,34 +77,6 @@ Building scalable web applications and leading product development.
 
 </td>
 
-<td align="center" width="33%">
-
-<img src="https://res.cloudinary.com/daqfdqebj/image/upload/v1782718510/Screenshot_2026-06-29_130445_ai7nuk.png" width="120px" style="border-radius:50%">
-
-### 👨‍💻 Shreya Raut
-
-**Co-Founder & Full-Stack Developer**
-
-Focused on modern frontend experiences and full-stack architecture.
-
-<a href="https://github.com/shreyaraut2008">🔗 GitHub</a>
-
-</td>
-
-<td align="center" width="33%">
-
-<img src="https://avatars.githubusercontent.com/u/1?v=4" width="120px" style="border-radius:50%">
-
-### 👨‍💻 Satyam Gupta
-
-**Co-Founder & Python Developer**
-
-Specializing in backend systems, automation, and AI integrations.
-
-<a href="https://github.com/Satyam-Gupta-Hub99">🔗 GitHub</a>
-
-</td>
-
 </tr>
 </table>
 
