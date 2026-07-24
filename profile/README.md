@@ -189,10 +189,10 @@ We are open to:
 
 | Platform | Link |
 |----------|------|
-| 🌐 Website | # |
+| 🌐 Website | primecodestudio.in |
 | 📧 Email | primcodestudio11@gmail.com |
 | 💼 LinkedIn | linkedin.com/company/# |
-| 📸 Instagram | # |
+| 📸 Instagram | primecodestudio|
 
 </div>
 
@@ -200,7 +200,7 @@ We are open to:
 
 <div align="center">
 
-### 🚀 Prime Code Studio
+### 🚀 PrimeCodeStudio
 
 **Your Vision, Our Code**
 
